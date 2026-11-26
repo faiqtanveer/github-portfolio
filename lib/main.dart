@@ -9,7 +9,9 @@ void main() {
   ui_web.platformViewRegistry.registerViewFactory(
     'portfolio-html',
         (int viewId) => html.IFrameElement()
-      ..src = 'portfolio.html'
+      // Cache-buster: always load the latest portfolio.html (uses ?t= because the
+      // Flutter service worker strips ?v= and would serve a cached copy).
+      ..src = 'portfolio.html?t=${DateTime.now().millisecondsSinceEpoch}'
       ..style.border = 'none'
       ..style.width = '100%'
       ..style.height = '100%',

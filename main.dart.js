@@ -52922,7 +52922,8 @@ A.a_U.prototype={}
 A.FJ.prototype={}
 A.a3t.prototype={
 $1(a){var s,r=document.createElement("iframe")
-r.src="portfolio.html"
+r.toString
+r.src="portfolio.html?t="+Date.now()
 s=r.style
 s.border="none"
 s=r.style

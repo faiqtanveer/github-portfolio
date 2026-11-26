@@ -3,11 +3,12 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "ca8e6b5864d9fcb9ff2d90e922b1b355",
+const RESOURCES = {"flutter_bootstrap.js": "2580b1935f1b7646f17c755210875f0a",
 "version.json": "c420e205d8eac4ccea99913b4a50bfa7",
 "index.html": "e6a7ae38677ace9319bb56b82942a1c6",
 "/": "e6a7ae38677ace9319bb56b82942a1c6",
-"main.dart.js": "54ceda21b8c7964a7eefade551151017",
+"images/steelstyle.jpg": "dd69f5a723b93dfdfafd8c578cc2b03b",
+"main.dart.js": "6bf5dddbe0eda62b4e8c6cab8545351f",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
 "manifest.json": "e61ddb14b344a0357dff2e4e50200377",
 "assets/NOTICES": "a4f3930da5637b9afee4f8e547e19215",
@@ -45,6 +46,7 @@ const RESOURCES = {"flutter_bootstrap.js": "ca8e6b5864d9fcb9ff2d90e922b1b355",
 "assets/assets/icons/twitter.svg": "a4a0163fef48a4247a305528c07bc4fa",
 "assets/assets/icons/dart.png": "1ab71d33e7ba834836197b4fa8726da0",
 "assets/assets/icons/behance.svg": "35ad2d47e647d0b168e7707b2984c6b5",
+"Muhammad_Faiq_Tanveer_Resume.pdf": "8ed670a738044313daff320a007e1b65",
 "canvaskit/skwasm.js": "8060d46e9a4901ca9991edd3a26be4f0",
 "canvaskit/skwasm_heavy.js": "740d43a6b8240ef9e23eed8c48840da4",
 "canvaskit/skwasm.js.symbols": "3a4aadf4e8141f284bd524976b1d6bdc",
@@ -57,7 +59,7 @@ const RESOURCES = {"flutter_bootstrap.js": "ca8e6b5864d9fcb9ff2d90e922b1b355",
 "canvaskit/canvaskit.js": "8331fe38e66b3a898c4f37648aaf7ee2",
 "canvaskit/canvaskit.wasm": "9b6a7830bf26959b200594729d73538e",
 "canvaskit/skwasm_heavy.wasm": "b0be7910760d205ea4e011458df6ee01",
-"portfolio.html": "c94811347aa4c94f03756ce68d2ec27c"};
+"portfolio.html": "a5634fa78a326d05003f971318cbc5aa"};
 // The application shell files that are downloaded before a service worker can
 // start.
 const CORE = ["main.dart.js",

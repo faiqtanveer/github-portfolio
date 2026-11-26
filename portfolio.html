@@ -426,6 +426,15 @@ h1.title .l2{font-size:.68em;line-height:1.1;margin-top:6px}
 .stack-note h3{font-family:var(--display);font-size:22px;font-weight:600;margin-bottom:8px}
 .stack-note p{color:var(--muted);font-size:15px}
 @media(max-width:900px){.stack-note{grid-template-columns:1fr}}
+/* ---- web projects (added) ---- */
+.webfeat{margin-bottom:20px}
+.wcover{display:block}
+.wcover svg{width:100%;height:100%;display:block;transition:transform .6s cubic-bezier(.2,.7,.3,1)}
+.pcard.has-cover:hover .wcover svg{transform:scale(1.04)}
+.wfeat{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:7px}
+.wfeat li{position:relative;padding-left:18px;color:var(--muted);font-size:13.8px;line-height:1.5}
+.wfeat li::before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:2px;background:linear-gradient(135deg,var(--aqua),var(--gold))}
+.mcover-cv{background:linear-gradient(150deg,#164a45,#0b2420)}
 /* ---- work grid (filterable) ---- */
 .wfilters{display:flex;flex-wrap:wrap;gap:8px;margin:-24px 0 28px}
 .wfilters button{font-family:var(--mono);font-size:12.5px;padding:8px 15px;border-radius:999px;border:1px solid var(--line-strong);
@@ -448,6 +457,46 @@ h1.title .l2{font-size:.68em;line-height:1.1;margin-top:6px}
 .wtags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
 .pill.wtv{color:var(--gold-soft);border-color:rgba(233,178,76,.28)}
 @media(max-width:760px){.wcard.wfeature{grid-column:auto}.wfilters{margin-top:-30px}}
+
+/* ---- hero tagline + web frame beside phone (added) ---- */
+h1.title .l2.tagline{font-size:clamp(17px,1.9vw,24px);line-height:1.45;letter-spacing:-.005em;font-weight:600;margin-top:18px;max-width:34em}
+h1.title .l2.tagline i{font-style:normal;opacity:.45;margin:0 .25em}
+.hero-inner{grid-template-columns:1.15fr .95fr}
+.device-stack{position:relative;justify-self:center;width:470px;height:580px}
+.device-stack .device{position:absolute;right:0;top:0}
+.webframe{position:absolute;left:0;top:230px;width:300px;border-radius:14px;overflow:hidden;z-index:1;
+  background:linear-gradient(165deg,#16222b,#0d151b);border:1px solid var(--line-strong);
+  box-shadow:0 30px 70px rgba(0,0,0,.55);animation:float 7s ease-in-out -2s infinite}
+.wf-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--line)}
+.wf-bar i{width:8px;height:8px;border-radius:50%;background:#ff5f57}.wf-bar i:nth-child(2){background:#febc2e}.wf-bar i:nth-child(3){background:#28c840}
+.wf-bar span{margin-left:8px;font-family:var(--mono);font-size:10.5px;color:var(--muted-2)}
+.wf-body{display:flex;gap:10px;padding:12px}
+.wf-side{display:flex;flex-direction:column;gap:7px;width:26px}
+.wf-side b{height:7px;border-radius:4px;background:rgba(255,255,255,.1)}.wf-side b.on{background:var(--aqua)}
+.wf-main{flex:1;display:flex;flex-direction:column;gap:9px}
+.wf-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.wf-stats div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:8px;padding:6px 7px}
+.wf-stats em{display:block;font-style:normal;font-family:var(--mono);font-size:8.5px;color:var(--muted-2)}
+.wf-stats strong{font-family:var(--display);font-size:12.5px;color:var(--text);font-weight:600}
+.wf-chart{height:58px;display:flex;align-items:flex-end;gap:5px;padding:6px;background:rgba(255,255,255,.03);border-radius:8px}
+.wf-chart span{flex:1;border-radius:3px 3px 0 0;background:linear-gradient(180deg,var(--aqua),rgba(58,215,196,.25))}
+.wf-rows{display:grid;gap:5px}.wf-rows i{height:7px;border-radius:4px;background:rgba(255,255,255,.07)}.wf-rows i:nth-child(2){width:80%}.wf-rows i:nth-child(3){width:62%}
+.wf-stack{padding:10px 12px 13px;border-top:1px solid var(--line);background:rgba(58,215,196,.04)}
+.wf-label{display:block;font-family:var(--mono);font-size:10px;color:var(--aqua);margin-bottom:7px}
+.wf-chips{display:flex;flex-wrap:wrap;gap:5px}
+.wf-chips span{font-family:var(--mono);font-size:10.5px;padding:3px 8px;border-radius:6px;border:1px solid;color:var(--text)}
+.c-net{border-color:#7c4dff!important;background:rgba(124,77,255,.15)}.c-ng{border-color:#dd2c3b!important;background:rgba(221,44,59,.14)}
+.c-sql{border-color:#2f7de1!important;background:rgba(47,125,225,.15)}.c-ai{border-color:var(--gold)!important;background:rgba(233,178,76,.14)}
+@media(max-width:1100px){.device-stack{width:420px}.webframe{width:262px}}
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr}
+  .device-stack{order:-1;width:100%;max-width:400px;height:560px}
+  .device-stack .device{right:6px}
+  .webframe{width:230px;top:220px}
+  .wf-stats strong{font-size:11px}
+}
+@media(max-width:420px){.device-stack{height:540px}.webframe{width:200px}.wf-stats{grid-template-columns:1fr 1fr}.wf-stats div:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){.webframe{animation:none}}
 </style>
 </head>
 <body>
@@ -467,6 +516,7 @@ h1.title .l2{font-size:.68em;line-height:1.1;margin-top:6px}
       <a href="#experience">experience</a>
       <a href="#work">work</a>
       <a href="#web">web</a>
+      <a href="Muhammad_Faiq_Tanveer_Resume.pdf" download target="_blank" rel="noopener">resume ↓</a>
       <a href="#contact" class="nav-cta">Get in touch</a>
     </nav>
     <button class="burger" id="burger" aria-label="Menu">☰</button>
@@ -479,16 +529,33 @@ h1.title .l2{font-size:.68em;line-height:1.1;margin-top:6px}
 <section class="hero">
   <div class="wrap hero-inner">
     <div>
-      <h1 class="title"><span class="title-line">Muhammad</span><span class="title-line">Faiq Tanveer</span><span class="l2 grad title-line">Senior Flutter Developer</span></h1>
-      <p class="lede reveal">I build <b>apps for phones, TVs and the web</b> — from a government HR platform for a Saudi ministry to streaming services running on iOS, Android, Apple TV, Fire TV, Android TV and Roku.</p>
+      <h1 class="title"><span class="title-line">Muhammad</span><span class="title-line">Faiq Tanveer</span><span class="l2 grad title-line tagline">Senior Flutter Developer <i>|</i> iOS, Android &amp; TV Apps (Apple TV, Fire TV, Roku) <i>|</i> Dart, Firebase, REST APIs <i>|</i> .NET, Angular &amp; SQL Server (AI-assisted)</span></h1>
+      <p class="lede reveal">I build <b>apps for phones, TVs and the web</b> — from a government HR platform for a Saudi ministry to streaming services on iOS, Android, Apple TV, Fire TV, Android TV and Roku, and full-stack platforms with <b>.NET, Angular and SQL Server</b>.</p>
       <div class="hero-cta reveal">
         <a href="#work" class="btn btn-primary">View work →</a>
+        <a href="Muhammad_Faiq_Tanveer_Resume.pdf" download target="_blank" rel="noopener" class="btn btn-ghost">Download CV ↓</a>
         <a href="mailto:faiqtanveer28@gmail.com" class="btn btn-ghost">Get in touch</a>
       </div>
       <div class="hero-stats reveal">
         <div class="stat"><div class="n">5<span>+</span></div><div class="k">Years building</div></div>
         <div class="stat"><div class="n">25<span>+</span></div><div class="k">Apps delivered</div></div>
         <div class="stat"><div class="n">6</div><div class="k">Platforms shipped</div></div>
+      </div>
+    </div>
+    <div class="device-stack">
+    <div class="webframe reveal" aria-label="Full-stack web: .NET, Angular and SQL Server">
+      <div class="wf-bar"><i></i><i></i><i></i><span>admin.dashboard &middot; .NET API</span></div>
+      <div class="wf-body">
+        <div class="wf-side"><b></b><b class="on"></b><b></b><b></b><b></b></div>
+        <div class="wf-main">
+          <div class="wf-stats"><div><em>Orders</em><strong>1,284</strong></div><div><em>Revenue</em><strong>Rs 4.2M</strong></div><div><em>Users</em><strong>3,910</strong></div></div>
+          <div class="wf-chart"><span style="height:38%"></span><span style="height:55%"></span><span style="height:46%"></span><span style="height:72%"></span><span style="height:60%"></span><span style="height:84%"></span><span style="height:70%"></span><span style="height:92%"></span></div>
+          <div class="wf-rows"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="wf-stack">
+        <span class="wf-label">// full-stack web</span>
+        <div class="wf-chips"><span class="c-net">.NET</span><span class="c-ng">Angular</span><span class="c-sql">SQL Server</span><span class="c-ai">AI-assisted</span></div>
       </div>
     </div>
     <div class="device reveal" id="device">
@@ -502,6 +569,7 @@ h1.title .l2{font-size:.68em;line-height:1.1;margin-top:6px}
         </div>
         <div class="screen-dock"><i></i><i></i><i></i><i></i></div>
       </div>
+    </div>
     </div>
   </div>
 </section>
@@ -523,10 +591,11 @@ h1.title .l2{font-size:.68em;line-height:1.1;margin-top:6px}
         <div class="sec-head" style="margin-bottom:26px">
           <h2>Turning designs into apps people<span class="grad"> actually use.</span></h2>
         </div>
-        <p>I'm a Flutter developer with <b>5+ years</b> of experience building cross-platform mobile applications across government, streaming, fintech, mobility, healthcare, and education.</p>
+        <p>I'm a Senior Flutter Developer with <b>5+ years</b> of experience building cross-platform mobile apps and native TV apps for government, streaming, fintech, healthcare, e-commerce and mobility clients, with <b>25+ products</b> delivered.</p>
         <p>Right now I'm a <b>Senior Flutter Developer at AQZ Solutions</b>, building streaming apps across phones, Apple TV, Fire TV, Android TV and Roku, and at <b>Macquires</b>, where I lead Flutter development on a government HR platform for Saudi Arabia's Ministry of Economy and Planning. I own features end-to-end — translating UX/UI designs into responsive interfaces, wiring up backend services and payment gateways, and shipping to production.</p>
-        <p>I'm also growing into <b>full-stack development</b>, building .NET APIs, Angular front ends and SQL Server databases with AI-assisted development.</p>
-        <p>I hold a <b>Master's in Computer Science</b> and certifications in Flutter and Firebase, and I care about clean, dependable code and details that make an app feel finished.</p>
+        <p>I'm also growing into <b>full-stack development</b>. With AI-assisted development, I've built four complete platforms with <b>.NET 10 Web APIs, Angular and SQL Server</b>: a notes app with real-time sync, a furniture store, a pet clinic platform and an e-commerce site with a live theme editor. <a href="#web" style="color:var(--aqua)">See them below →</a></p>
+        <p>I hold a <b>Master's in Computer Science</b> from COMSATS University and certifications in Flutter and Firebase, and I care about clean, dependable code and details that make an app feel finished.</p>
+        <p><a href="Muhammad_Faiq_Tanveer_Resume.pdf" download target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:6px">Download my CV ↓</a></p>
       </div>
       <aside class="facts reveal">
         <div class="frow"><span class="fk">Based in</span><span class="fv">Lahore, Pakistan</span></div>
@@ -567,7 +636,7 @@ h1.title .l2{font-size:.68em;line-height:1.1;margin-top:6px}
         </div>
         <div class="tool-col">
           <h4>Full-stack (AI-assisted)</h4>
-          <div class="chips"><span class="chip">.NET APIs</span><span class="chip">Angular</span><span class="chip">SQL Server</span><span class="chip">HTML / CSS / JS</span><span class="chip">SEO</span></div>
+          <div class="chips"><span class="chip">.NET 10 / ASP.NET Core</span><span class="chip">EF Core</span><span class="chip">SQL Server</span><span class="chip">Angular</span><span class="chip">SignalR</span><span class="chip">JWT</span><span class="chip">xUnit</span><span class="chip">Docker</span><span class="chip">AWS + Terraform</span><span class="chip">HTML / CSS / JS</span></div>
         </div>
         <div class="tool-col">
           <h4>Tooling &amp; Quality</h4>
@@ -612,31 +681,31 @@ h1.title .l2{font-size:.68em;line-height:1.1;margin-top:6px}
         <div class="when">Nov 2025 — Present · Onsite</div>
         <h3>Senior Flutter Developer</h3>
         <div class="co">AQZ Solutions</div>
-        <p>Building streaming ecosystems for AGTV, TruBlu, Grace Media and Fyre — Flutter mobile apps with native Kotlin and Swift players, SwiftUI Apple TV apps and Kotlin Fire TV and Android TV apps — with phone-to-TV casting, encrypted HLS playback and publishing to every major store.</p>
+        <p>Building streaming ecosystems for AGTV, TruBlu, Grace Media and Fyre — Flutter mobile apps with native Kotlin (ExoPlayer) and Swift (AVPlayer) players, SwiftUI Apple TV apps and Kotlin Compose Fire TV and Android TV apps — with phone-to-TV casting, encrypted HLS playback and publishing to every major store. Also working across the full Joet ride-hailing stack (Flutter, Stripe payments in Angular and .NET, Keycloak, AWS Terraform) and built the Solos Coffee app on Firebase.</p>
       </div>
       <div class="job reveal">
         <div class="when">Sep 2023 — Present · Remote</div>
         <h3>Senior Flutter Developer</h3>
         <div class="co">Macquires</div>
-        <p>Lead Flutter development on a government HR platform for Saudi Arabia's Ministry of Economy and Planning — building features for attendance, leave, and employee data, driving agile delivery, and collaborating with designers to ship responsive interfaces. Also building the Al Jasser Holding employee services app and contributing to IamSigner, NSuite, NAction and NService.</p>
+        <p>Lead Flutter development on Madaar, the HR platform for Saudi Arabia's Ministry of Economy and Planning — attendance, leave, secondments and employee data. Building the bilingual Al Jasser Holding Employee Services Portal app with 12-role approval chains on Oracle ORDS APIs, scoping mobile delivery in client proposals, and contributing to IamSigner, NSuite, NAction and NService.</p>
       </div>
       <div class="job reveal">
         <div class="when">Jan 2024 — Sep 2024</div>
         <h3>Co-Principal</h3>
         <div class="co">Acheronix IT Solutions</div>
-        <p>Built the company website with SEO-optimized service pages and led technical proposals for the software studio.</p>
+        <p>Built the company website with nine SEO-optimized service pages, a blog and a generated design system, and led technical proposals and an AI-assisted outbound growth strategy.</p>
       </div>
       <div class="job reveal">
         <div class="when">Dec 2021 — Aug 2023</div>
         <h3>Flutter Developer</h3>
         <div class="co">NexgenVentures</div>
-        <p>Built the full MealSmash restaurant ecosystem across seven apps, integrated Stripe and PayPal, fixed critical bugs in ride-hailing and school-management apps, and developed the Salah Mate prayer companion.</p>
+        <p>Built the full MealSmash restaurant ecosystem across seven apps with Stripe and PayPal, developed the Salah Mate prayer companion with mosque TV and kiosk apps, shipped CSS Exam Companion to both stores, contributed to POD (an Athena EMR health app), and fixed critical bugs in ride-hailing and school-management apps.</p>
       </div>
       <div class="job reveal">
         <div class="when">Sep 2020 — Mar 2021</div>
         <h3>Flutter Developer</h3>
         <div class="co">AppRays</div>
-        <p>Developed the CSS Exam Companion app (live on both stores) and contributed to POD, a health application for analyzing medical reports.</p>
+        <p>Built responsive Flutter interfaces with Firebase back ends for client projects.</p>
       </div>
       <div class="job reveal">
         <div class="when">Feb 2020 — Apr 2020 · Remote</div>
@@ -714,23 +783,66 @@ fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
     <div class="sec-head reveal">
       <div class="eyebrow"><span class="num">04</span> Web &amp; Full-stack</div>
       <h2>Beyond mobile, <span class="grad">across the stack.</span></h2>
-      <p>I build websites and back ends too, pairing my mobile architecture experience with AI-assisted development.</p>
+      <p>Four complete platforms built with .NET 10 Web APIs, Angular and SQL Server, each with its own admin panel, automated tests and Docker setup, plus websites for clients.</p>
     </div>
     <div class="stack-note reveal">
       <div>
         <h3>Full-stack, built with AI</h3>
-        <p>Using AI tools alongside my own engineering, I design and ship .NET REST APIs, Angular front ends and SQL Server databases.</p>
+        <p>I design the data model, API contracts and user flows myself, then use Claude as a coding agent to build, test and document each feature, reviewing every change before it lands.</p>
       </div>
-      <div class="chips"><span class="chip">.NET APIs</span><span class="chip">Angular</span><span class="chip">SQL Server</span><span class="chip">HTML / CSS / JS</span><span class="chip">AI-assisted</span></div>
+      <div class="chips"><span class="chip">C# / .NET 10</span><span class="chip">ASP.NET Core</span><span class="chip">EF Core</span><span class="chip">SQL Server</span><span class="chip">Angular</span><span class="chip">SignalR</span><span class="chip">JWT</span><span class="chip">xUnit</span><span class="chip">Docker</span><span class="chip">AI-assisted</span></div>
+    </div>
+    <div class="featured webfeat">
+      <article class="pcard has-cover tilt reveal">
+        <div class="pcover "><img class="shot" loading="lazy" src="images/steelstyle.jpg" alt="Steel Style Furniture homepage"></div>
+        <div class="pc-inner">
+          <div class="pc-body">
+          <div class="tag">E-commerce · Custom orders</div>
+          <h3>Steel Style Furniture</h3>
+          <p>An online store for a steel furniture factory in Lahore, with three ways to buy: from the catalogue, customised, or from your own uploaded design.</p>
+          <ul class="wfeat"><li>Customise panel with a live price breakdown, plus instant estimates and quotes accepted online</li><li>“Steely” AI assistant in English, Urdu and Roman Urdu that turns chats into design requests</li><li>Admin panel with revenue dashboard, orders, design requests, products and testimonials</li><li>English and Urdu (right to left), light and dark mode, cash on delivery</li></ul>
+          <div class="meta"><span class="pill">.NET 10</span><span class="pill">Angular</span><span class="pill">SQL Server</span><span class="pill">EF Core</span><span class="pill">JWT</span><span class="pill">Claude API</span><span class="pill">xUnit</span><span class="pill">Docker</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="pcard has-cover tilt reveal">
+        <div class="pcover wcover"><svg viewBox="0 0 480 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="480" height="210" fill="#0d3b37"/><rect x="60" y="40" width="130" height="130" rx="36" fill="#0f6e66"/><g fill="#fff"><ellipse cx="125" cy="118" rx="26" ry="21"/><ellipse cx="90" cy="90" rx="10" ry="13"/><ellipse cx="108" cy="68" rx="10" ry="13"/><ellipse cx="142" cy="68" rx="10" ry="13"/><ellipse cx="160" cy="90" rx="10" ry="13"/></g><circle cx="182" cy="46" r="16" fill="#e2703f"/><path d="M182 38v16M174 46h16" stroke="#fff" stroke-width="4"/><rect x="230" y="44" width="190" height="122" rx="14" fill="#11504a"/><rect x="248" y="62" width="90" height="9" rx="4" fill="#e0f1ed"/><g fill="#0f6e66"><rect x="248" y="84" width="34" height="30" rx="7"/><rect x="290" y="84" width="34" height="30" rx="7" fill="#e2703f"/><rect x="332" y="84" width="34" height="30" rx="7"/><rect x="374" y="84" width="30" height="30" rx="7"/></g><rect x="248" y="128" width="72" height="22" rx="8" fill="#e2703f"/><rect x="328" y="128" width="76" height="22" rx="8" fill="#1a6a62"/></svg></div>
+        <div class="pc-inner">
+          <div class="pc-body">
+          <div class="tag">Healthcare · Clinic + shop</div>
+          <h3>PawsCare</h3>
+          <p>A veterinary clinic platform where every pet has one profile shared by the clinic, the reminders and the pet food and accessories shop.</p>
+          <ul class="wfeat"><li>Online booking for clinic, home and video visits with live free slots and WhatsApp reminders</li><li>Medical history, weight chart, vaccination cards and auto-planned vaccine schedules</li><li>Shop with “For my pet”, feeding calculator and prescription items locked until a vet visit</li><li>Staff panel with per-vet schedules, roles for admin, vet, receptionist and shop staff, and revenue reports; “Paws” AI symptom checker</li></ul>
+          <div class="meta"><span class="pill">.NET 10</span><span class="pill">Angular</span><span class="pill">SQL Server</span><span class="pill">Background workers</span><span class="pill">Phone OTP</span><span class="pill">Claude API</span><span class="pill">xUnit</span><span class="pill">Docker</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="pcard has-cover tilt reveal">
+        <div class="pcover wcover"><svg viewBox="0 0 480 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="480" height="210" fill="#0c0f1d"/><rect x="40" y="30" width="130" height="150" rx="12" fill="#121731"/><g><rect x="54" y="46" width="70" height="8" rx="4" fill="#eef0f8"/><rect x="54" y="66" width="102" height="18" rx="6" fill="#2440e6"/><rect x="54" y="90" width="102" height="18" rx="6" fill="#1c2244"/><rect x="54" y="114" width="102" height="18" rx="6" fill="#1c2244"/><rect x="54" y="150" width="102" height="18" rx="9" fill="#ffb21e"/></g><rect x="186" y="30" width="254" height="150" rx="12" fill="#f3f5f8"/><rect x="186" y="30" width="254" height="14" rx="6" fill="#2440e6"/><rect x="200" y="54" width="226" height="56" rx="8" fill="#1b2140"/><rect x="214" y="68" width="90" height="10" rx="5" fill="#fff"/><rect x="214" y="86" width="50" height="14" rx="5" fill="#2440e6"/><g fill="#dfe3ec"><rect x="200" y="120" width="68" height="46" rx="6"/><rect x="279" y="120" width="68" height="46" rx="6"/><rect x="358" y="120" width="68" height="46" rx="6"/></g><rect x="204" y="124" width="26" height="10" rx="3" fill="#de2f4a"/><rect x="196" y="50" width="234" height="64" rx="10" fill="none" stroke="#2440e6" stroke-width="2.5"/></svg></div>
+        <div class="pc-inner">
+          <div class="pc-body">
+          <div class="tag">E-commerce · Theme engine</div>
+          <h3>Stryde</h3>
+          <p>A complete online store with a storefront, a staff admin panel, and a Theme Studio where the owner designs the whole site with a live preview.</p>
+          <ul class="wfeat"><li>21 drag-and-drop section types, 7 presets, drafts, publish and version history</li><li>Typo-tolerant search, colour and size variants, back-in-stock alerts, one-page checkout</li><li>Orders with refunds and restock, coupons, flash sales, abandoned-cart WhatsApp reminders</li><li>Custom staff roles with permissions and a full activity log; tests for pricing, coupons, delivery and permissions</li></ul>
+          <div class="meta"><span class="pill">.NET 10</span><span class="pill">Angular</span><span class="pill">SQL Server</span><span class="pill">EF Core</span><span class="pill">Background jobs</span><span class="pill">xUnit</span><span class="pill">Docker</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="pcard has-cover tilt reveal">
+        <div class="pcover wcover"><svg viewBox="0 0 480 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="480" height="210" fill="#141f3a"/><g opacity=".9"><rect x="70" y="36" width="120" height="150" rx="12" fill="#1d2c52"/><rect x="84" y="56" width="70" height="8" rx="4" fill="#7fa6ff"/><rect x="84" y="76" width="92" height="6" rx="3" fill="#3b5590"/><rect x="84" y="90" width="80" height="6" rx="3" fill="#3b5590"/><rect x="84" y="112" width="12" height="12" rx="3" fill="none" stroke="#7fe9dc" stroke-width="2"/><path d="M86 118l3 3 6-7" stroke="#7fe9dc" stroke-width="2" fill="none"/><rect x="102" y="114" width="60" height="6" rx="3" fill="#3b5590"/><rect x="210" y="36" width="200" height="150" rx="12" fill="#1a2747"/><rect x="226" y="54" width="110" height="10" rx="5" fill="#e9eefc"/><rect x="226" y="76" width="168" height="6" rx="3" fill="#3b5590"/><rect x="226" y="90" width="150" height="6" rx="3" fill="#3b5590"/><rect x="226" y="104" width="160" height="6" rx="3" fill="#3b5590"/><rect x="226" y="132" width="64" height="22" rx="11" fill="#2a3d6e"/><rect x="298" y="132" width="78" height="22" rx="11" fill="#2a3d6e"/><circle cx="392" cy="56" r="12" fill="#e9b24c"/><circle cx="374" cy="56" r="12" fill="#3ad7c4" stroke="#1a2747" stroke-width="3"/></g></svg></div>
+        <div class="pc-inner">
+          <div class="pc-body">
+          <div class="tag">Productivity · Real-time</div>
+          <h3>Folio</h3>
+          <p>A notes app organised into projects, folders and notes, with sharing, real-time collaboration and AI built in.</p>
+          <ul class="wfeat"><li>Markdown editor with split preview, checklists, templates, tags and drag-to-organise</li><li>Share projects as viewer or editor, public read-only links and real-time sync with SignalR</li><li>Trash with 30-day auto-purge, version history, attachments, reminders and export to .md, PDF or .zip</li><li>AI that summarises notes, suggests tags and answers questions across all your notes</li></ul>
+          <div class="meta"><span class="pill">.NET 10</span><span class="pill">Angular</span><span class="pill">SQL Server</span><span class="pill">SignalR</span><span class="pill">JWT</span><span class="pill">Claude API</span><span class="pill">xUnit</span><span class="pill">Vitest</span><span class="pill">Docker</span></div>
+          </div>
+        </div>
+      </article>
     </div>
     <div class="more-grid">
-      <div class="mcard has-cover reveal">
-        <div class="mcover mcover-ph mcover-steel"><span>SS</span></div>
-        <div class="mbody">
-          <div class="mh"><span class="mdot" style="background:#3ad7c4"></span><h4>Steel Style Furniture</h4></div>
-          <p>An online store for a Lahore steel furniture factory — office, school and household furniture, customer sign-in, custom design uploads and an AI chatbot for customisation. Built with .NET, Angular and SQL Server.</p>
-        </div>
-      </div>
       <div class="mcard has-cover reveal">
         <div class="mcover mcover-ph mcover-talentia"><span>TG</span></div>
         <div class="mbody">
@@ -745,6 +857,13 @@ fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
           <p>A software studio website with nine SEO-optimized service pages, a blog and a design system generated from content data.</p>
         </div>
       </div>
+      <a class="mcard has-cover reveal" href="Muhammad_Faiq_Tanveer_Resume.pdf" download target="_blank" rel="noopener"><span class="go" aria-hidden="true">↓</span>
+        <div class="mcover mcover-ph mcover-cv"><span>CV</span></div>
+        <div class="mbody">
+          <div class="mh"><span class="mdot" style="background:#3ad7c4"></span><h4>Download my CV</h4></div>
+          <p>The full picture in one PDF: experience, skills, selected projects and education.</p>
+        </div>
+      </a>
     </div>
   </div>
 </section>
@@ -754,11 +873,12 @@ fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   <div class="wrap reveal">
     <div class="eyebrow" style="justify-content:center"><span class="num">05</span> Contact</div>
     <h2>Let's build something<br><span class="grad">worth shipping.</span></h2>
-    <p>Open to Flutter, mobile and TV developer roles and freelance projects. The fastest way to reach me is email — I usually reply within a day.</p>
+    <p>Open to Flutter, mobile, TV and full-stack roles and freelance projects. The fastest way to reach me is email.</p>
     <div class="contact-links">
       <a href="mailto:faiqtanveer28@gmail.com" class="btn btn-primary">faiqtanveer28@gmail.com</a>
       <a href="tel:+923154152935" class="btn btn-ghost">+92 315 4152935</a>
       <a href="https://linkedin.com/in/faiqtanveer" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+      <a href="Muhammad_Faiq_Tanveer_Resume.pdf" download target="_blank" rel="noopener" class="btn btn-ghost">Download CV ↓</a>
     </div>
   </div>
 </section>
